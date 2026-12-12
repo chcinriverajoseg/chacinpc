@@ -47,7 +47,7 @@ export default function Services() {
           <div className="service-block__label">
             <span className="service-block__tag">hardware &amp; software</span>
             <h3>Reparación y mantención de PC</h3>
-            <p>Servicio presencial en Concón, Viña del Mar, Valparaíso y alrededores.</p>
+            <p>Servicio presencial en Concón, Viña del Mar y Quintero.</p>
           </div>
           <div className="service-block__grid">
             {PC_SERVICES.map(s => <ServiceCard key={s.title} {...s} />)}

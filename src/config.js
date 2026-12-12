@@ -7,7 +7,7 @@ export const CONTACT = {
   github: "https://github.com/chcinriverajoseg",
   linkedin: "https://www.linkedin.com/in/jose-chacin-946a4330b",
   email: "josegregoriochacin@gmail.com",
-  location: "Valparaíso — Concón, Chile",
+  location: "Concón · Viña del Mar · Quintero",
 };
 
 export const whatsappLink = (message) => {

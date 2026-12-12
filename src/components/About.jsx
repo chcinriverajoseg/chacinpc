@@ -20,7 +20,7 @@ export default function About() {
           </div>
           <div className="about__location">
             <MapPin size={13} />
-            Valparaíso — Concón, Chile
+            Concón, Chile
           </div>
         </div>
 
@@ -29,7 +29,7 @@ export default function About() {
           <h2 className="section-title">José Chacín</h2>
           <p className="about__text">
             Desarrollador fullstack autodidacta y técnico en computadores, basado en
-            Valparaíso — Concón, Chile. Aprendí a programar construyendo proyectos reales
+            Concón, Chile. Aprendí a programar construyendo proyectos reales
             desde cero: plataformas de streaming, apps sociales con chat en tiempo real,
             apps móviles y sitios para negocios.
           </p>

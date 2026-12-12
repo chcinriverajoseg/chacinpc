@@ -4,7 +4,7 @@ import { whatsappLink } from '../config';
 import './Hero.css';
 
 const LINES = [
-  { label: 'ubicacion', value: 'Valparaíso — Concón, Chile', ok: true },
+  { label: 'ubicacion', value: 'Concón · Viña · Quintero', ok: true },
   { label: 'especialidad', value: 'fullstack developer + soporte técnico', ok: true },
   { label: 'hardware', value: 'diagnóstico completado ✓', ok: true },
   { label: 'disponibilidad', value: 'ACTIVA', ok: true },
@@ -28,7 +28,7 @@ export default function Hero() {
         <div className="hero__text">
           <div className="hero__location">
             <MapPin size={13} />
-            Valparaíso — Concón, Chile
+            Concón · Viña del Mar · Quintero
           </div>
 
           <h1 className="hero__title">

@@ -77,7 +77,7 @@ export default function Contact() {
           <div className="contact__info">
             <MapPin size={16} />
             <div>
-              <strong>Concón · Viña del Mar · Quintero · Valparaíso</strong>
+              <strong>Concón · Viña del Mar · Quintero</strong>
               <span>Lunes a viernes de 10:00 a 19:00 · A domicilio lunes y miércoles · También remoto</span>
             </div>
           </div>

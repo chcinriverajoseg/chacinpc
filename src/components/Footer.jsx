@@ -10,7 +10,7 @@ export default function Footer() {
           <img src="/logo-96.webp" alt="" width="36" height="36" loading="lazy" className="footer__logo" />
           <div>
             <span className="footer__name">ChacinPC</span>
-            <span className="footer__tagline">Reparación PC · Desarrollo Web · {CONTACT.location.replace('Santiago', 'Valparaíso — Concón')}</span>
+            <span className="footer__tagline">Reparación PC · Desarrollo Web · {CONTACT.location}</span>
           </div>
         </div>
         <span className="footer__copy">© {year} ChacinPC — José Chacín</span>
