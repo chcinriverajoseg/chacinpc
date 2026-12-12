@@ -38,3 +38,25 @@
   font-size: 0.76rem;
   color: var(--text-muted);
 }
+
+.footer__meta {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.footer__links { display: flex; gap: 16px; }
+.footer__links a,
+.footer__links button {
+  font: inherit;
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.footer__links a:hover,
+.footer__links button:hover { color: var(--text); }
