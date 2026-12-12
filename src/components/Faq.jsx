@@ -4,7 +4,7 @@ import './Faq.css';
 const FAQS = [
   {
     q: '¿Qué días atiendes?',
-    a: 'De lunes a viernes. Escríbeme por WhatsApp y coordinamos el horario.',
+    a: 'De lunes a viernes, de 10:00 a 19:00. Escríbeme por WhatsApp y coordinamos.',
   },
   {
     q: '¿Vas a domicilio?',
@@ -36,7 +36,7 @@ export default function Faq() {
             Lo que más me preguntan sobre el servicio de reparación y mantención.
           </p>
           <ul className="faq__schedule">
-            <li><CalendarDays size={16} /> Atención de lunes a viernes</li>
+            <li><CalendarDays size={16} /> Lunes a viernes, de 10:00 a 19:00</li>
             <li><Home size={16} /> A domicilio: lunes y miércoles</li>
           </ul>
         </div>

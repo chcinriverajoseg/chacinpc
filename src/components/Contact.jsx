@@ -1,4 +1,4 @@
-import { MessageCircle, MapPin, ArrowRight, Mail } from 'lucide-react';
+import { MessageCircle, MapPin, ArrowRight, Mail, Star } from 'lucide-react';
 import { InstagramIcon, FacebookIcon } from './BrandIcons';
 import { CONTACT, whatsappLink } from '../config';
 import './Contact.css';
@@ -40,7 +40,7 @@ export default function Contact() {
             </div>
             <div className="contact__card-body">
               <span className="contact__card-title">Instagram</span>
-              <span className="contact__card-sub">@chacinpc</span>
+              <span className="contact__card-sub">{CONTACT.instagramHandle}</span>
             </div>
           </a>
 
@@ -64,11 +64,21 @@ export default function Contact() {
             </div>
           </a>
 
+          <a href={CONTACT.googleReviews} target="_blank" rel="noopener noreferrer" className="contact__card contact__card--wide">
+            <div className="contact__card-icon">
+              <Star size={22} />
+            </div>
+            <div className="contact__card-body">
+              <span className="contact__card-title">Google</span>
+              <span className="contact__card-sub">¿Ya trabajamos juntos? Déjame tu reseña</span>
+            </div>
+          </a>
+
           <div className="contact__info">
             <MapPin size={16} />
             <div>
-              <strong>Concón · Viña del Mar · Valparaíso</strong>
-              <span>Lunes a viernes · A domicilio lunes y miércoles · También remoto</span>
+              <strong>Concón · Viña del Mar · Quintero · Valparaíso</strong>
+              <span>Lunes a viernes de 10:00 a 19:00 · A domicilio lunes y miércoles · También remoto</span>
             </div>
           </div>
         </div>
