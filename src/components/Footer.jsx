@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer__inner">
         <div className="footer__brand">
-          <img src="/logo.jpg" alt="ChacinPC" className="footer__logo" />
+          <img src="/logo-96.webp" alt="" width="36" height="36" loading="lazy" className="footer__logo" />
           <div>
             <span className="footer__name">ChacinPC</span>
             <span className="footer__tagline">Reparación PC · Desarrollo Web · {CONTACT.location.replace('Santiago', 'Valparaíso — Concón')}</span>

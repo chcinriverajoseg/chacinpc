@@ -73,6 +73,9 @@
 .header__nav--mobile {
   display: flex;
   flex-direction: column;
+  background: rgba(6, 17, 31, 0.97);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
   gap: 4px;
   padding: 8px 28px 20px;
   background: rgba(6, 17, 31, 0.97);

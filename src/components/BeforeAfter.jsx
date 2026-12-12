@@ -1,7 +1,7 @@
 import { useState, useRef, useCallback } from 'react';
 import './BeforeAfter.css';
 
-export default function BeforeAfter({ antes, despues, label }) {
+export default function BeforeAfter({ antes, despues, label, altAntes = 'Antes', altDespues = 'Después' }) {
   const [pos, setPos] = useState(50);
   const containerRef = useRef(null);
   const dragging = useRef(false);
@@ -29,11 +29,11 @@ export default function BeforeAfter({ antes, despues, label }) {
       onTouchMove={onTouchMove}
     >
       {/* Foto DESPUÉS (fondo completo) */}
-      <img src={despues} alt="Después" className="ba__img ba__img--after" draggable={false} />
+      <img src={despues} alt={altDespues} width="900" height="675" loading="lazy" className="ba__img ba__img--after" draggable={false} />
 
       {/* Foto ANTES (recortada) */}
       <div className="ba__before" style={{ width: `${pos}%` }}>
-        <img src={antes} alt="Antes" className="ba__img ba__img--before" draggable={false} />
+        <img src={antes} alt={altAntes} width="900" height="675" loading="lazy" className="ba__img ba__img--before" draggable={false} />
       </div>
 
       {/* Divisor */}

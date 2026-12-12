@@ -1,9 +1,9 @@
-import { ExternalLink, MapPin, Code2, Wrench } from 'lucide-react';
+import { ArrowDown, Mail, MapPin, Code2, Wrench } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './BrandIcons';
 import { CONTACT } from '../config';
 import './About.css';
 
-const STACK = ['React', 'Node.js', 'Express', 'MongoDB', 'JavaScript', 'Vite', 'Socket.io', 'React Native', 'Git', 'REST APIs'];
+const STACK = ['React', 'Node.js', 'Express', 'MongoDB', 'PostgreSQL', 'JavaScript', 'Vite', 'Tailwind CSS', 'Framer Motion', 'Socket.io', 'JWT', 'React Native', 'Leaflet', 'Git', 'REST APIs'];
 
 export default function About() {
   return (
@@ -12,7 +12,7 @@ export default function About() {
       <div className="container about__inner">
         <div className="about__photo-col">
           <div className="about__logo-wrap">
-            <img src="/logo.jpg" alt="ChacinPC" className="about__logo" />
+            <img src="/logo-400.webp" alt="" width="200" height="200" loading="lazy" className="about__logo" />
           </div>
           <div className="about__badges">
             <span className="about__badge"><Wrench size={13} /> Técnico en PC</span>
@@ -53,8 +53,11 @@ export default function About() {
             <a href={CONTACT.linkedin} target="_blank" rel="noopener noreferrer" className="about__link">
               <LinkedinIcon /> LinkedIn
             </a>
-            <a href={CONTACT.portfolioUrl} target="_blank" rel="noopener noreferrer" className="about__link about__link--accent">
-              <ExternalLink size={14} /> Ver portfolio
+            <a href={`mailto:${CONTACT.email}`} className="about__link">
+              <Mail size={14} /> Email
+            </a>
+            <a href="#proyectos" className="about__link about__link--accent">
+              <ArrowDown size={14} /> Ver proyectos
             </a>
           </div>
         </div>

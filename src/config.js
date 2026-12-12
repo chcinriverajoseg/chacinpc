@@ -4,7 +4,7 @@ export const CONTACT = {
   facebook: "https://www.facebook.com/share/18mCXmw3rr/",
   github: "https://github.com/chcinriverajoseg",
   linkedin: "https://www.linkedin.com/in/jose-chacin-946a4330b",
-  portfolioUrl: "https://cine-joseito.vercel.app",
+  email: "josegregoriochacin@gmail.com",
   location: "Valparaíso — Concón, Chile",
 };
 

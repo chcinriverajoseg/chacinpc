@@ -67,7 +67,7 @@ export default function Hero() {
           <div className="hero__logo-wrap">
             <div className="hero__logo-ring hero__logo-ring--outer" />
             <div className="hero__logo-ring hero__logo-ring--inner" />
-            <img src="/logo.jpg" alt="ChacinPC" className="hero__logo" />
+            <img src="/logo-400.webp" alt="Logo de ChacinPC" width="200" height="200" fetchPriority="high" className="hero__logo" />
           </div>
 
           <div className="hero__terminal">

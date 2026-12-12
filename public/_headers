@@ -1,0 +1,18 @@
+# Cabeceras de Netlify. Funciona con despliegue desde GitHub o subiendo la carpeta dist.
+# La CSP va en modo "Report-Only": no bloquea nada, solo avisa en la consola del navegador.
+# Si en unos días no aparecen avisos, cambia el nombre a "Content-Security-Policy".
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; media-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+
+# Archivos con hash en el nombre: un año en caché
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Fotos y videos de la galería: una semana
+/trabajos/*
+  Cache-Control: public, max-age=604800

@@ -10,8 +10,9 @@ import Footer from './components/Footer';
 export default function App() {
   return (
     <>
+      <a href="#main" className="skip-link">Saltar al contenido</a>
       <Header />
-      <main>
+      <main id="main">
         <Hero />
         <Services />
         <Gallery />

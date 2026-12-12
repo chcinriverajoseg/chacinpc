@@ -1,4 +1,4 @@
-import { MessageCircle, MapPin, ArrowRight } from 'lucide-react';
+import { MessageCircle, MapPin, ArrowRight, Mail } from 'lucide-react';
 import { InstagramIcon, FacebookIcon } from './BrandIcons';
 import { CONTACT, whatsappLink } from '../config';
 import './Contact.css';
@@ -54,10 +54,20 @@ export default function Contact() {
             </div>
           </a>
 
+          <a href={`mailto:${CONTACT.email}`} className="contact__card">
+            <div className="contact__card-icon">
+              <Mail size={22} />
+            </div>
+            <div className="contact__card-body">
+              <span className="contact__card-title">Email</span>
+              <span className="contact__card-sub">{CONTACT.email}</span>
+            </div>
+          </a>
+
           <div className="contact__info">
             <MapPin size={16} />
             <div>
-              <strong>Valparaíso — Concón, Chile</strong>
+              <strong>Concón · Viña del Mar · Valparaíso</strong>
               <span>Atención presencial y remota</span>
             </div>
           </div>

@@ -51,24 +51,11 @@
 }
 .project-card:hover .project-card__glow { opacity: 0.08; }
 
-.project-card__top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
 .project-card__name {
   font-family: var(--font-display);
   font-size: 1rem;
   font-weight: 700;
   color: var(--text);
-}
-.project-card__ext {
-  color: var(--text-muted);
-  transition: color 0.2s;
-  flex-shrink: 0;
-}
-.project-card:hover .project-card__ext {
-  color: var(--card-color, var(--accent));
 }
 .project-card__desc {
   font-size: 0.84rem;
@@ -90,6 +77,32 @@
   padding: 3px 8px;
   border-radius: 4px;
 }
+
+.project-card__links {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+  position: relative;
+}
+.project-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  border: 1px solid var(--border-bright);
+  padding: 7px 12px;
+  border-radius: 6px;
+  transition: border-color 0.2s, color 0.2s;
+}
+.project-card__link svg { width: 14px; height: 14px; }
+.project-card__link:hover,
+.project-card__link:focus-visible {
+  border-color: var(--card-color, var(--accent));
+  color: var(--text);
+}
+.project-card__link--primary { color: var(--text); }
 
 /* últimas 2 tarjetas centradas */
 .project-card:nth-child(4) { grid-column: 1 / 2; }
