@@ -68,7 +68,7 @@ export default function Contact() {
             <MapPin size={16} />
             <div>
               <strong>Concón · Viña del Mar · Valparaíso</strong>
-              <span>Atención presencial y remota</span>
+              <span>Lunes a viernes · A domicilio lunes y miércoles · También remoto</span>
             </div>
           </div>
         </div>
