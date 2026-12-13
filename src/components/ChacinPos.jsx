@@ -1,4 +1,4 @@
-import { Wallet, Calculator, Users, Store, BarChart3, MonitorSmartphone, ArrowRight, Check } from 'lucide-react';
+import { Wallet, Calculator, Users, Store, BarChart3, MonitorSmartphone, ArrowRight } from 'lucide-react';
 import { whatsappLink } from '../config';
 import './ChacinPos.css';
 
@@ -11,7 +11,7 @@ const FEATURES = [
   { icon: MonitorSmartphone, title: 'Se instala como app', desc: 'Funciona en el navegador y se instala en el computador o la tablet.' },
 ];
 
-const DEMO_LINK = whatsappLink('Hola, quiero ver una demo de ChacinPOS para mi negocio');
+const NOTIFY_LINK = whatsappLink('Hola, quiero que me avisen cuando ChacinPOS esté disponible para mi negocio');
 
 export default function ChacinPos() {
   return (
@@ -22,7 +22,7 @@ export default function ChacinPos() {
           <span className="section-eyebrow">// software para tu negocio</span>
           <h2 className="section-title">ChacinPOS: punto de venta<br />para comercios chilenos</h2>
           <p className="section-subtitle">
-            Sistema de punto de venta que desarrollé para minimarkets, carnicerías y
+            Sistema de punto de venta que estoy desarrollando para minimarkets, carnicerías y
             comercios de barrio. Vende, cobra y cuadra la caja desde el computador o la tablet.
           </p>
         </div>
@@ -40,18 +40,17 @@ export default function ChacinPos() {
             ))}
           </ul>
 
-          <aside className="pos__plan" aria-label="Precio de ChacinPOS">
-            <span className="pos__plan-badge">Primer mes gratis · primeros 10 negocios</span>
-            <p className="pos__plan-from">Planes desde</p>
-            <p className="pos__plan-price">$9.990 <span>+ IVA / mes</span></p>
-            <ul className="pos__plan-list">
-              <li><Check size={16} aria-hidden="true" /> <strong>Básico:</strong> $9.990 + IVA / mes</li>
-              <li><Check size={16} aria-hidden="true" /> <strong>Pro:</strong> $14.990 + IVA / mes</li>
-            </ul>
-            <a href={DEMO_LINK} target="_blank" rel="noopener noreferrer" className="pos__plan-cta">
-              Pedir una demo <ArrowRight size={16} aria-hidden="true" />
+          <aside className="pos__plan" aria-label="Disponibilidad de ChacinPOS">
+            <span className="pos__plan-badge">Próximamente</span>
+            <p className="pos__plan-title">Estoy terminando la boleta electrónica</p>
+            <p className="pos__plan-text">
+              Las funciones de venta ya están listas. Falta conectar la emisión de boletas
+              electrónicas; cuando esté integrada, ChacinPOS sale a la venta.
+            </p>
+            <a href={NOTIFY_LINK} target="_blank" rel="noopener noreferrer" className="pos__plan-cta">
+              Avísame cuando esté listo <ArrowRight size={16} aria-hidden="true" />
             </a>
-            <p className="pos__plan-note">Te muestro el sistema funcionando y vemos qué plan te conviene.</p>
+            <p className="pos__plan-note">Te escribo por WhatsApp apenas esté disponible.</p>
           </aside>
         </div>
       </div>

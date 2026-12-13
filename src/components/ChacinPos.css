@@ -67,18 +67,14 @@
   border-radius: 100px;
   margin-bottom: 18px;
 }
-.pos__plan-from { font-size: 0.85rem; color: var(--text-dim); }
-.pos__plan-price {
+.pos__plan-title {
   font-family: var(--font-display);
-  font-size: 2.4rem;
+  font-size: 1.35rem;
   font-weight: 700;
-  line-height: 1.1;
-  margin: 4px 0 18px;
+  line-height: 1.25;
+  margin-bottom: 10px;
 }
-.pos__plan-price span { font-size: 0.95rem; font-weight: 500; color: var(--text-dim); }
-.pos__plan-list { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
-.pos__plan-list li { display: flex; align-items: center; gap: 8px; font-size: 0.92rem; color: var(--text); }
-.pos__plan-list svg { color: var(--accent-green); flex-shrink: 0; }
+.pos__plan-text { font-size: 0.92rem; line-height: 1.6; color: var(--text-dim); margin-bottom: 24px; }
 .pos__plan-cta {
   display: flex; align-items: center; justify-content: center; gap: 8px;
   width: 100%;
