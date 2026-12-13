@@ -209,6 +209,7 @@
   font-size: 0.82rem;
   line-height: 2;
 }
+.terminal__line--pending { visibility: hidden; }
 .t--sym { color: var(--accent); }
 .t--key { color: #58ccff; }
 .t--sep { color: var(--text-muted); }

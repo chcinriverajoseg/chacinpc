@@ -3,7 +3,7 @@ export const CONTACT = {
   instagram: "https://www.instagram.com/chacinpc/",
   instagramHandle: "@chacinpc",
   googleReviews: "https://g.page/r/CW2ZVZZCS0LmEBM/review",
-  facebook: "https://www.facebook.com/share/18mCXmw3rr/",
+  facebook: "https://www.facebook.com/profile.php?id=61590455891797",
   github: "https://github.com/chcinriverajoseg",
   linkedin: "https://www.linkedin.com/in/jose-chacin-946a4330b",
   email: "josegregoriochacin@gmail.com",

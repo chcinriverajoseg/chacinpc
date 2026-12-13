@@ -81,19 +81,22 @@ export default function Hero() {
               <p className="terminal__line">
                 <span className="t--sym">$</span> ./estado --sistema
               </p>
-              {LINES.slice(0, visibleLines).map(line => (
-                <p key={line.label} className="terminal__line">
+              {/* Todas las líneas ocupan su lugar desde el inicio; solo se van mostrando.
+                  Así la caja no crece y la página no salta (CLS). */}
+              {LINES.map((line, i) => (
+                <p
+                  key={line.label}
+                  className={`terminal__line${i < visibleLines ? '' : ' terminal__line--pending'}`}
+                >
                   <span className="t--key">{line.label}</span>
                   <span className="t--sep"> : </span>
                   <span className="t--val">{line.value}</span>
                 </p>
               ))}
-              {visibleLines >= LINES.length && (
-                <p className="terminal__line">
-                  <span className="t--sym">$</span>
-                  <span className="t--cursor" />
-                </p>
-              )}
+              <p className={`terminal__line${visibleLines >= LINES.length ? '' : ' terminal__line--pending'}`}>
+                <span className="t--sym">$</span>
+                <span className="t--cursor" />
+              </p>
             </div>
           </div>
         </div>
