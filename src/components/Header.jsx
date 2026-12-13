@@ -5,6 +5,7 @@ import './Header.css';
 
 const NAV_LINKS = [
   { href: '#servicios', label: 'Servicios' },
+  { href: '#paginas-web', label: 'Páginas web' },
   { href: '#chacinpos', label: 'ChacinPOS' },
   { href: '#proyectos', label: 'Proyectos' },
   { href: '#sobre-mi', label: 'Sobre mí' },

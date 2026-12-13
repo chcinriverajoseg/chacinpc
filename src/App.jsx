@@ -2,6 +2,7 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import Services from './components/Services';
 import ChacinPos from './components/ChacinPos';
+import WebServices from './components/WebServices';
 import Gallery from './components/Gallery';
 import WhatsAppFloat from './components/WhatsAppFloat';
 import Projects from './components/Projects';
@@ -19,8 +20,9 @@ export default function App() {
       <main id="main">
         <Hero />
         <Services />
-        <ChacinPos />
         <Gallery />
+        <WebServices />
+        <ChacinPos />
         <Projects />
         <About />
         <Faq />
