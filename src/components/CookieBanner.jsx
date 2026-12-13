@@ -11,6 +11,11 @@ function readChoice() {
 export default function CookieBanner() {
   const [visible, setVisible] = useState(() => readChoice() === null);
 
+  // Marca el <html> mientras el aviso está visible (el botón flotante de WhatsApp se corre hacia arriba)
+  useEffect(() => {
+    document.documentElement.classList.toggle('has-cookie-banner', visible);
+  }, [visible]);
+
   useEffect(() => {
     const open = () => setVisible(true);
     window.addEventListener(OPEN_COOKIE_SETTINGS, open);

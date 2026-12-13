@@ -1,0 +1,39 @@
+.wa-float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 18px;
+  border-radius: 100px;
+  background: #157a3e;          /* verde con contraste AA (5,4:1) para texto blanco */
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  transform: translateY(16px);
+  pointer-events: none;
+  transition: opacity 0.25s, transform 0.25s, background 0.2s, bottom 0.25s;
+}
+.wa-float--visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+.wa-float:hover { background: #10652f; }
+
+/* Mientras está el aviso de cookies, el botón sube para no taparlo */
+html.has-cookie-banner .wa-float { bottom: 120px; }
+
+@media (max-width: 600px) {
+  .wa-float { right: 16px; bottom: 16px; padding: 14px; }
+  .wa-float__label { display: none; }
+  html.has-cookie-banner .wa-float { bottom: 190px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wa-float { transition: none; }
+}

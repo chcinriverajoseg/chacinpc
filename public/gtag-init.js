@@ -43,5 +43,6 @@ document.addEventListener('click', function (e) {
   var a = e.target.closest && e.target.closest('a[href*="wa.me"]');
   if (!a) return;
   var section = a.closest('section');
-  gtag('event', 'whatsapp_click', { seccion: section ? section.id : 'menu' });
+  var origen = a.getAttribute('data-seccion') || (section ? section.id : 'menu');
+  gtag('event', 'whatsapp_click', { seccion: origen });
 });
