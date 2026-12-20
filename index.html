@@ -12,8 +12,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="canonical" href="https://chacinpc.netlify.app/" />
 
-    <title>Reparación de PC y Páginas Web en Concón y Viña | ChacinPC</title>
-    <meta name="description" content="Reparación y mantención de PC desde $15.000 y páginas web desde $120.000 en Concón, Viña del Mar y Quintero. Diagnóstico claro y atención directa." />
+    <title>Páginas Web para Negocios y Reparación de PC en Concón y Viña | ChacinPC</title>
+    <meta name="description" content="Páginas web para negocios desde $120.000 y catálogos online con pedidos por WhatsApp en Concón, Viña del Mar y Quintero. También reparación de PC desde $15.000." />
     <meta name="robots" content="index, follow" />
     <meta name="author" content="José Chacín — ChacinPC" />
 
@@ -21,18 +21,18 @@
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_CL" />
     <meta property="og:site_name" content="ChacinPC" />
-    <meta property="og:title" content="ChacinPC — Reparación PC y Desarrollo Web" />
-    <meta property="og:description" content="Técnico en computadores y desarrollador fullstack en Concón, Viña del Mar y Quintero. Reparación, mantención y páginas web profesionales." />
+    <meta property="og:title" content="ChacinPC — Páginas web para negocios y reparación de PC" />
+    <meta property="og:description" content="Páginas web y catálogos online con pedidos por WhatsApp para negocios de Concón, Viña del Mar y Quintero. También reparación y mantención de PC." />
     <meta property="og:image" content="https://chacinpc.netlify.app/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="ChacinPC: reparación de PC y desarrollo web en Concón, Viña del Mar y Quintero" />
+    <meta property="og:image:alt" content="ChacinPC: páginas web para negocios y reparación de PC en Concón, Viña del Mar y Quintero" />
     <meta property="og:url" content="https://chacinpc.netlify.app/" />
 
     <!-- Twitter/X card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="ChacinPC — Reparación PC y Desarrollo Web" />
-    <meta name="twitter:description" content="Técnico en computadores y desarrollador fullstack en Concón, Viña del Mar y Quintero. Reparación, mantención y páginas web profesionales." />
+    <meta name="twitter:title" content="ChacinPC — Páginas web para negocios y reparación de PC" />
+    <meta name="twitter:description" content="Páginas web y catálogos online con pedidos por WhatsApp para negocios de Concón, Viña del Mar y Quintero. También reparación y mantención de PC." />
     <meta name="twitter:image" content="https://chacinpc.netlify.app/og-image.jpg" />
 
     <!-- Local business structured data (helps Google understand who/where/what) -->
@@ -67,12 +67,38 @@
         "https://github.com/chcinriverajoseg",
         "https://www.linkedin.com/in/jose-chacin-946a4330b"
       ],
-      "description": "Técnico en computadores y desarrollador fullstack en Concón, Viña del Mar y Quintero. Reparación y mantención de PC, y desarrollo de páginas web profesionales."
+      "description": "Desarrollador web en Concón: páginas web y catálogos online con pedidos por WhatsApp para negocios de Concón, Viña del Mar y Quintero. También reparación y mantención de PC.",
+      "founder": { "@type": "Person", "name": "José Chacín" },
+      "knowsAbout": ["Diseño web", "Desarrollo web", "React", "Node.js", "Reparación de computadores"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Servicios de ChacinPC",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Página web para negocios", "description": "Página moderna adaptada al celular con servicios, horario, mapa y botón de WhatsApp." }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 120000, "priceCurrency": "CLP" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Menú o catálogo online con pedidos por WhatsApp", "description": "Productos con fotos y precios y carrito que envía el pedido armado por WhatsApp." }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 260000, "priceCurrency": "CLP" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mejoras y mantención de páginas web" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 50000, "priceCurrency": "CLP" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Reparación y mantención de PC y notebooks" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 15000, "priceCurrency": "CLP" } }
+        ]
+      }
     }
     </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Contenido estático para buscadores: React lo reemplaza al cargar -->
+      <main>
+        <h1>ChacinPC — Páginas web para negocios en Concón y Viña del Mar</h1>
+        <p>Desarrollo páginas web modernas y catálogos online con pedidos por WhatsApp para negocios de Concón, Viña del Mar y Quintero: restaurantes, sangucherías, panaderías, tiendas y profesionales.</p>
+        <h2>Servicios</h2>
+        <ul>
+          <li>Página web para negocios, desde $120.000</li>
+          <li>Menú o catálogo online con pedidos por WhatsApp, desde $260.000</li>
+          <li>Mejoras y mantención de páginas web, desde $50.000</li>
+          <li>Reparación y mantención de PC y notebooks, desde $15.000</li>
+        </ul>
+        <p>Cotiza por WhatsApp: <a href="https://wa.me/56944019952">+56 9 4401 9952</a></p>
+      </main>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
